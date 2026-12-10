@@ -1,0 +1,47 @@
+- generic [ref=e1]:
+  - generic [ref=e177]:
+    - generic [ref=e178]:
+      - banner [ref=e179]:
+        - link "Skip to main content" [ref=e180] [cursor=pointer]
+        - generic [ref=e181]:
+          - link [ref=e182] [cursor=pointer]:
+            - /url: "#/2025/overview"
+            - img "TaxCaddy - Part of Thomson Reuters" [ref=e183]
+          - generic [ref=e187]:
+            - button "Open Notifications false" [ref=e189] [cursor=pointer]
+            - button "N B NiwTaxCaddy BlankData Feedback" [ref=e194] [cursor=pointer]:
+              - generic [ref=e195]: N B
+              - generic [ref=e196]: NiwTaxCaddy BlankData
+              - button "Feedback" [ref=e663]
+      - navigation [ref=e201]:
+        - generic [ref=e202]:
+          - generic [ref=e204]:
+            - tab "Overview" [ref=e205] [cursor=pointer]
+            - tab "Documents" [active] [selected] [ref=e210] [cursor=pointer]
+            - tab "Messages" [ref=e216] [cursor=pointer]
+            - tab "Tax Returns" [ref=e222] [cursor=pointer]
+            - tab "Tax Payments" [ref=e228] [cursor=pointer]
+            - tab "Invoices" [ref=e234] [cursor=pointer]
+          - generic:
+            - generic:
+              - search "Sitewide":
+                - generic [ref=e239]:
+                  - generic [ref=e240]: "Search:"
+                  - combobox "Search:" [ref=e241]
+                - button "Open search" [ref=e242] [cursor=pointer]
+                - generic [ref=e245]: When results are available use up and down arrow keys to navigate.
+    - main [ref=e246]:
+      - generic [ref=e611]:
+        - generic [ref=e612]:
+          - generic [ref=e613]:
+            - generic [ref=e615]:
+              - generic [ref=e616]: TAX YEAR
+              - combobox "TAX YEAR" [ref=e618] [cursor=pointer]:
+                - option "2025" [selected]
+                - option "2026"
+            - button "Smart Links" [ref=e620] [cursor=pointer]
+          - generic [ref=e625]: "Phase: Gather & Prepare"
+        - generic [ref=e629]:
+          - heading "View Requested Items and Manage Your Documents" [level=1] [ref=e631]
+          - heading "Loading Activity..." [level=2] [ref=e685]
+  - button "Hello, have a question? Let’s chat." [ref=e170] [cursor=pointer]

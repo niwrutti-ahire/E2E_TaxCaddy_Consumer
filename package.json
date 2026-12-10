@@ -1,0 +1,27 @@
+{
+  "name": "e2e_taxcaddy_consumer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "TCLogin": "npx.cmd playwright test tests/specs/tclogin.spec.js",
+    "allure:generate": "npx.cmd allure generate ./allure-results --clean -o ./allure-report",
+    "allure:open": "npx.cmd allure open ./allure-report",
+    "test:allure": "npx.cmd playwright test tests/specs/tclogin.spec.js && npx.cmd allure generate ./allure-results --clean -o ./allure-report && npx.cmd allure open ./allure-report",
+    "report": "node scripts/show-report.js",
+    "report:alt": "node scripts/show-report.js --port 9423"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.4",
+    "allure-commandline": "^2.46.1",
+    "allure-playwright": "^3.15.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.8"
+  }
+}

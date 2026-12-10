@@ -1,0 +1,34 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e177]:
+    - generic [ref=e178]:
+      - banner [ref=e179]:
+        - link "Skip to main content" [ref=e3560] [cursor=pointer]
+        - generic [ref=e181]:
+          - link [ref=e3561] [cursor=pointer]:
+            - /url: "#/2025/overview"
+            - img "TaxCaddy - Part of Thomson Reuters" [ref=e3562]
+          - generic [ref=e187]:
+            - button "Open Notifications false" [ref=e3563] [cursor=pointer]
+            - button "N B NiwTaxCaddy BlankData Feedback" [ref=e3564] [cursor=pointer]:
+              - generic [ref=e195]: N B
+              - generic [ref=e196]: NiwTaxCaddy BlankData
+              - button "Feedback" [ref=e3565]
+      - navigation [ref=e201]:
+        - generic [ref=e202]:
+          - generic [ref=e204]:
+            - tab "Overview" [ref=e3567] [cursor=pointer]
+            - tab "Documents" [ref=e3568] [cursor=pointer]
+            - tab "Messages" [ref=e3569] [cursor=pointer]
+            - tab "Tax Returns" [ref=e3570] [cursor=pointer]
+            - tab "Tax Payments" [ref=e3571] [cursor=pointer]
+            - tab "Invoices" [ref=e3572] [cursor=pointer]
+          - generic:
+            - generic:
+              - search "Sitewide":
+                - generic [ref=e239]:
+                  - generic [ref=e240]: "Search:"
+                  - combobox "Search:" [ref=e3573]
+                - button "Open search" [ref=e3574] [cursor=pointer]
+                - generic [ref=e245]: When results are available use up and down arrow keys to navigate.
+    - main [ref=e246]
+  - button "Hello, have a question? Let’s chat." [ref=e3575] [cursor=pointer]

@@ -1,0 +1,75 @@
+- generic [ref=e1]:
+  - generic [ref=e177]:
+    - generic [ref=e178]:
+      - banner [ref=e179]:
+        - link [ref=e4848] [cursor=pointer]: Skip to main content
+        - generic [ref=e181]:
+          - link [ref=e4849] [cursor=pointer]:
+            - /url: "#/2026/overview"
+          - generic [ref=e187]:
+            - button [ref=e4851] [cursor=pointer]
+            - button [expanded] [ref=e4852] [cursor=pointer]:
+              - generic [ref=e195]: N B
+              - generic [ref=e196]: NiwTaxCaddy BlankData
+              - button [ref=e4853]:
+                - generic [ref=e4818]: Feedback
+      - navigation [ref=e201]:
+        - generic [ref=e202]:
+          - generic [ref=e204]:
+            - tab [ref=e4854] [cursor=pointer]:
+              - generic [ref=e209]: Overview
+            - tab [selected] [ref=e4855] [cursor=pointer]:
+              - generic [ref=e215]: Documents
+            - tab [ref=e4856] [cursor=pointer]:
+              - generic [ref=e221]: Messages
+            - tab [ref=e4857] [cursor=pointer]:
+              - generic [ref=e227]: Tax Returns
+            - tab [ref=e4858] [cursor=pointer]:
+              - generic [ref=e233]: Tax Payments
+            - tab [ref=e4859] [cursor=pointer]:
+              - generic [ref=e238]: Invoices
+          - generic [ref=e239]:
+            - generic [ref=e240]: "Search:"
+            - combobox [ref=e4860]
+          - button [ref=e4861] [cursor=pointer]
+          - generic [ref=e245]: When results are available use up and down arrow keys to navigate.
+    - main [ref=e246]:
+      - generic [ref=e3658]:
+        - generic [ref=e3659]:
+          - generic [ref=e3660]:
+            - generic [ref=e3662]:
+              - generic [ref=e3663]: TAX YEAR
+              - combobox [ref=e4862] [cursor=pointer]
+            - button [ref=e4863] [cursor=pointer]:
+              - generic [ref=e3672]: Smart Links
+          - generic [ref=e3673]: "Phase: Gather & Prepare"
+        - generic [ref=e3677]:
+          - generic [ref=e3678]:
+            - heading [level=1] [ref=e4864]: View Requested Items and Manage Your Documents
+            - generic [ref=e4819]:
+              - generic [ref=e4820]:
+                - heading [level=2] [ref=e4865]: Uploaded Documents
+                - tablist [ref=e4822]:
+                  - tab [ref=e4866] [cursor=pointer]: Requested Items (0)
+                  - tab [selected] [ref=e4867] [cursor=pointer]: Uploaded Documents (0)
+                - alert [ref=e4825]:
+                  - button [disabled]:
+                    - generic: DOWNLOAD
+              - button [ref=e4868] [cursor=pointer]:
+                - generic [ref=e4830]: Drag and drop or click to upload documents like W-2s, 1099s, 1098s, Schedule K-1s, etc.
+              - generic [ref=e4833]:
+                - generic [ref=e4836]: You don't have any uploaded documents yet.
+                - button [ref=e4869] [cursor=pointer]: Upload Documents
+          - generic [ref=e3765]:
+            - heading [level=2] [ref=e4870]: Activity Feed
+            - generic [ref=e4842]:
+              - generic [ref=e4846]: You don't have any activity yet.
+              - generic [ref=e4847]: Once you start collecting documents and sending messages, all your activity appears here.
+  - button [ref=e4871] [cursor=pointer]
+  - menu [ref=e4874]:
+    - menuitem "Settings" [active] [ref=e4875] [cursor=pointer]
+    - menuitem "Activity Feed" [ref=e4876] [cursor=pointer]
+    - menuitem "Help" [ref=e4877] [cursor=pointer]
+    - menuitem "Tutorial" [ref=e4878] [cursor=pointer]
+    - menuitem "Smart Links" [ref=e4879] [cursor=pointer]
+    - menuitem "Log Out" [ref=e4880] [cursor=pointer]

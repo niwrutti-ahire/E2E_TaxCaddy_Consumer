@@ -1,0 +1,468 @@
+- generic [ref=e1]:
+  - generic [ref=e177]:
+    - generic [ref=e178]:
+      - banner [ref=e179]:
+        - link "Skip to main content" [ref=e2874] [cursor=pointer]
+        - generic [ref=e181]:
+          - link [ref=e2875] [cursor=pointer]:
+            - /url: "#/2025/overview"
+            - img "TaxCaddy - Part of Thomson Reuters" [ref=e2876]
+          - generic [ref=e187]:
+            - button "Open Notifications false" [ref=e2877] [cursor=pointer]
+            - button "N B NiwTaxCaddy BlankData Feedback" [ref=e2878] [cursor=pointer]:
+              - generic [ref=e195]: N B
+              - generic [ref=e196]: NiwTaxCaddy BlankData
+              - button "Feedback" [ref=e2879]
+      - navigation [ref=e201]:
+        - generic [ref=e202]:
+          - generic [ref=e204]:
+            - tab "Overview" [ref=e2881] [cursor=pointer]
+            - tab "Documents" [selected] [ref=e2882] [cursor=pointer]
+            - tab "Messages" [ref=e2883] [cursor=pointer]
+            - tab "Tax Returns" [ref=e2884] [cursor=pointer]
+            - tab "Tax Payments" [ref=e2885] [cursor=pointer]
+            - tab "Invoices" [ref=e2886] [cursor=pointer]
+          - generic:
+            - generic:
+              - search "Sitewide":
+                - generic [ref=e239]:
+                  - generic [ref=e240]: "Search:"
+                  - combobox "Search:" [ref=e2887]
+                - button "Open search" [ref=e2888] [cursor=pointer]
+                - generic [ref=e245]: When results are available use up and down arrow keys to navigate.
+    - main [ref=e246]:
+      - generic [ref=e611]:
+        - generic [ref=e612]:
+          - generic [ref=e613]:
+            - generic [ref=e615]:
+              - generic [ref=e616]: TAX YEAR
+              - combobox "TAX YEAR" [ref=e2889] [cursor=pointer]:
+                - option "2025" [selected]
+                - option "2026"
+            - generic [ref=e619]:
+              - button "Indicate you have provided all your documents for this tax year. You will still be able to upload documents." [ref=e2890] [cursor=pointer]: done uploading
+              - button "Smart Links" [ref=e2891] [cursor=pointer]
+          - generic [ref=e625]: "Phase: Gather & Prepare"
+        - generic [ref=e629]:
+          - generic [ref=e630]:
+            - heading "View Requested Items and Manage Your Documents" [level=1] [ref=e2892]
+            - generic [ref=e1017]:
+              - generic [ref=e1018]:
+                - heading "Uploaded Documents" [level=2] [ref=e2893]
+                - tablist [ref=e1020]:
+                  - tab "Requested Items (0)" [ref=e2894] [cursor=pointer]
+                  - tab "Uploaded Documents (2)" [selected] [ref=e2895] [cursor=pointer]
+                - alert [ref=e1023]:
+                  - button "DOWNLOAD" [disabled]
+              - button "Drag and drop or click to upload documents like W-2s, 1099s, 1098s, Schedule K-1s, etc." [ref=e2896] [cursor=pointer]
+              - generic [ref=e1029]:
+                - generic [ref=e1031] [cursor=pointer]:
+                  - checkbox "Select All" [ref=e2897]
+                  - generic [ref=e1036]: Select All
+                - table "Uncategorized" [ref=e2898]:
+                  - heading "Uncategorized (2)" [level=3] [ref=e2899]:
+                    - generic "Uncategorized" [ref=e2900]
+                    - generic [ref=e1041]: (2)
+                  - rowgroup [ref=e1042]:
+                    - row [ref=e2901]:
+                      - columnheader [ref=e2902]:
+                        - generic "Select all in Uncategorized" [ref=e2903] [cursor=pointer]:
+                          - checkbox [ref=e2904]
+                      - columnheader "Type" [ref=e2907]
+                      - columnheader "Document Name" [ref=e2908]
+                      - columnheader "Uploaded On" [ref=e2909]
+                      - columnheader "Document Request" [ref=e2910]
+                      - columnheader "Categorization" [ref=e2911]
+                      - columnheader "Actions" [ref=e2912]
+                  - rowgroup [ref=e1056]:
+                    - row [ref=e2913] [cursor=pointer]:
+                      - cell [ref=e2914]:
+                        - checkbox "Document 2025 - Uncategorized - test_document1" [ref=e2915]
+                      - cell [ref=e2916]:
+                        - generic "Document Type Icon" [ref=e2917]:
+                          - img "Document Type - PDF" [ref=e2918]
+                      - cell "2025 - Uncategorized test_document1" [ref=e2919]:
+                        - generic [ref=e1070]:
+                          - generic [ref=e1071]: 2025 - Uncategorized
+                          - generic [ref=e1072]: test_document1
+                      - cell "10/15/2026 - 08:04 PM" [ref=e2920]
+                      - cell "No" [ref=e2921]
+                      - cell
+                      - cell [ref=e2922]:
+                        - button "open document menu options for test_document1" [active] [ref=e2923]
+                    - row [ref=e2924] [cursor=pointer]:
+                      - cell [ref=e2925]:
+                        - checkbox "Document 2025 - Uncategorized - test_document1" [ref=e2926]
+                      - cell [ref=e2927]:
+                        - generic "Document Type Icon" [ref=e2928]:
+                          - img "Document Type - PDF" [ref=e2929]
+                      - cell "2025 - Uncategorized test_document1" [ref=e2930]:
+                        - generic [ref=e1092]:
+                          - generic [ref=e1093]: 2025 - Uncategorized
+                          - generic [ref=e1094]: test_document1
+                      - cell "10/15/2026 - 08:08 PM" [ref=e2931]
+                      - cell "No" [ref=e2932]
+                      - cell
+                      - cell [ref=e2933]:
+                        - button "open document menu options for test_document1" [ref=e2934]
+          - generic [ref=e653]:
+            - heading "Activity Feed" [level=2] [ref=e2935]
+            - generic [ref=e1105]:
+              - generic [ref=e1106]:
+                - generic [ref=e1108]:
+                  - generic [ref=e1109]: Thursday, October 15, 2026
+                  - generic [ref=e1110]: Thursday, October 15, 2026
+                - generic [ref=e1112]:
+                  - generic [ref=e1113]: N B
+                  - generic [ref=e1115]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2936]
+                    - generic [ref=e1117]: 8:08 PM
+                    - paragraph [ref=e1124]: has uploaded test_document1.pdf.
+                  - link "View test_document1 document" [ref=e2937] [cursor=pointer]:
+                    - /url: "#/2025/tax-document/1010678524?workflow=view"
+                    - generic [ref=e1126]: VIEW
+                - generic [ref=e1130]:
+                  - generic [ref=e1131]: N B
+                  - generic [ref=e1133]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2938]
+                    - generic [ref=e1135]: 8:04 PM
+                    - paragraph [ref=e1142]: has uploaded test_document1.pdf.
+                  - link "View test_document1 document" [ref=e2939] [cursor=pointer]:
+                    - /url: "#/2025/tax-document/1010678467?workflow=view"
+                    - generic [ref=e1144]: VIEW
+                - generic [ref=e1148]:
+                  - generic [ref=e1149]: N B
+                  - generic [ref=e1151]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2940]
+                    - generic [ref=e1153]: 8:03 PM
+                    - paragraph [ref=e1160]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e2941] [cursor=pointer]:
+                    - generic [ref=e1162]: UNDO
+                - generic [ref=e1167]:
+                  - generic [ref=e1168]: N B
+                  - generic [ref=e1170]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2942]
+                    - generic [ref=e1172]: 8:01 PM
+                    - paragraph [ref=e1179]: has deleted POM.pdf.
+                  - button "Undo last action" [ref=e2943] [cursor=pointer]:
+                    - generic [ref=e1181]: UNDO
+                - generic [ref=e1186]:
+                  - generic [ref=e1187]: N B
+                  - generic [ref=e1189]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2944]
+                    - generic [ref=e1191]: 8:00 PM
+                    - paragraph [ref=e1198]: has uploaded test_document1.pdf.
+                - generic [ref=e1200]:
+                  - generic [ref=e1201]: N B
+                  - generic [ref=e1203]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2945]
+                    - generic [ref=e1205]: 7:58 PM
+                    - paragraph [ref=e1212]: has uploaded POM.pdf.
+                - generic [ref=e1214]:
+                  - generic [ref=e1215]: N B
+                  - generic [ref=e1217]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2946]
+                    - generic [ref=e1219]: 7:55 PM
+                    - paragraph [ref=e1226]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e2947] [cursor=pointer]:
+                    - generic [ref=e1228]: UNDO
+                - generic [ref=e1233]:
+                  - generic [ref=e1234]: N B
+                  - generic [ref=e1236]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2948]
+                    - generic [ref=e1238]: 7:55 PM
+                    - paragraph [ref=e1245]: has uploaded test_document1.pdf.
+                - generic [ref=e1247]:
+                  - generic [ref=e1248]: N B
+                  - generic [ref=e1250]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2949]
+                    - generic [ref=e1252]: 7:51 PM
+                    - paragraph [ref=e1259]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e2950] [cursor=pointer]:
+                    - generic [ref=e1261]: UNDO
+                - generic [ref=e1266]:
+                  - generic [ref=e1267]: N B
+                  - generic [ref=e1269]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2951]
+                    - generic [ref=e1271]: 7:49 PM
+                    - paragraph [ref=e1278]: has uploaded test_document1.pdf.
+                - generic [ref=e1280]:
+                  - generic [ref=e1281]: N B
+                  - generic [ref=e1283]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2952]
+                    - generic [ref=e1285]: 7:37 PM
+                    - paragraph [ref=e1292]: has deleted Rest API.pdf.
+                  - button "Undo last action" [ref=e2953] [cursor=pointer]:
+                    - generic [ref=e1294]: UNDO
+                - generic [ref=e1299]:
+                  - generic [ref=e1300]: N B
+                  - generic [ref=e1302]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2954]
+                    - generic [ref=e1304]: 7:35 PM
+                    - paragraph [ref=e1311]: has uploaded Rest API.pdf.
+                - generic [ref=e1313]:
+                  - generic [ref=e1314]: N B
+                  - generic [ref=e1316]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2955]
+                    - generic [ref=e1318]: 7:21 PM
+                    - paragraph [ref=e1325]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e2956] [cursor=pointer]:
+                    - generic [ref=e1327]: UNDO
+                - generic [ref=e1332]:
+                  - generic [ref=e1333]: N B
+                  - generic [ref=e1335]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2957]
+                    - generic [ref=e1337]: 7:19 PM
+                    - paragraph [ref=e1344]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e2958] [cursor=pointer]:
+                    - generic [ref=e1346]: UNDO
+                - generic [ref=e1351]:
+                  - generic [ref=e1352]: N B
+                  - generic [ref=e1354]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2959]
+                    - generic [ref=e1356]: 7:19 PM
+                    - paragraph [ref=e1363]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e2960] [cursor=pointer]:
+                    - generic [ref=e1365]: UNDO
+                - generic [ref=e1370]:
+                  - generic [ref=e1371]: N B
+                  - generic [ref=e1373]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2961]
+                    - generic [ref=e1375]: 7:19 PM
+                    - paragraph [ref=e1382]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e2962] [cursor=pointer]:
+                    - generic [ref=e1384]: UNDO
+                - generic [ref=e1389]:
+                  - generic [ref=e1390]: N B
+                  - generic [ref=e1392]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2963]
+                    - generic [ref=e1394]: 7:19 PM
+                    - paragraph [ref=e1401]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e2964] [cursor=pointer]:
+                    - generic [ref=e1403]: UNDO
+                - generic [ref=e1408]:
+                  - generic [ref=e1409]: N B
+                  - generic [ref=e1411]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2965]
+                    - generic [ref=e1413]: 7:19 PM
+                    - paragraph [ref=e1420]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e2966] [cursor=pointer]:
+                    - generic [ref=e1422]: UNDO
+                - generic [ref=e1427]:
+                  - generic [ref=e1428]: N B
+                  - generic [ref=e1430]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2967]
+                    - generic [ref=e1432]: 7:19 PM
+                    - paragraph [ref=e1439]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e2968] [cursor=pointer]:
+                    - generic [ref=e1441]: UNDO
+                - generic [ref=e1446]:
+                  - generic [ref=e1447]: N B
+                  - generic [ref=e1449]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2969]
+                    - generic [ref=e1451]: 7:18 PM
+                    - paragraph [ref=e1458]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e2970] [cursor=pointer]:
+                    - generic [ref=e1460]: UNDO
+                - generic [ref=e1465]:
+                  - generic [ref=e1466]: N B
+                  - generic [ref=e1468]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2971]
+                    - generic [ref=e1470]: 7:18 PM
+                    - paragraph [ref=e1477]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e2972] [cursor=pointer]:
+                    - generic [ref=e1479]: UNDO
+                - generic [ref=e1484]:
+                  - generic [ref=e1485]: N B
+                  - generic [ref=e1487]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2973]
+                    - generic [ref=e1489]: 7:18 PM
+                    - paragraph [ref=e1496]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e2974] [cursor=pointer]:
+                    - generic [ref=e1498]: UNDO
+                - generic [ref=e1503]:
+                  - generic [ref=e1504]: N B
+                  - generic [ref=e1506]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2975]
+                    - generic [ref=e1508]: 7:18 PM
+                    - paragraph [ref=e1515]: has deleted POM.pdf.
+                  - button "Undo last action" [ref=e2976] [cursor=pointer]:
+                    - generic [ref=e1517]: UNDO
+                - generic [ref=e1522]:
+                  - generic [ref=e1523]: N B
+                  - generic [ref=e1525]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2977]
+                    - generic [ref=e1527]: 7:16 PM
+                    - paragraph [ref=e1534]: has uploaded test_document1.pdf.
+                - generic [ref=e1536]:
+                  - generic [ref=e1537]: N B
+                  - generic [ref=e1539]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2978]
+                    - generic [ref=e1541]: 7:09 PM
+                    - paragraph [ref=e1548]: has uploaded test_document1.pdf.
+                - generic [ref=e1550]:
+                  - generic [ref=e1551]: N B
+                  - generic [ref=e1553]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2979]
+                    - generic [ref=e1555]: 4:52 PM
+                    - paragraph [ref=e1562]: has restored POM.pdf.
+                - generic [ref=e1564]:
+                  - generic [ref=e1565]: N B
+                  - generic [ref=e1567]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2980]
+                    - generic [ref=e1569]: 4:52 PM
+                    - paragraph [ref=e1576]: has deleted POM.pdf.
+                - generic [ref=e1578]:
+                  - generic [ref=e1579]: N B
+                  - generic [ref=e1581]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2981]
+                    - generic [ref=e1583]: 4:51 PM
+                    - paragraph [ref=e1590]: has uploaded test_document1.pdf.
+                - generic [ref=e1592]:
+                  - generic [ref=e1593]: N B
+                  - generic [ref=e1595]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2982]
+                    - generic [ref=e1597]: 4:50 PM
+                    - paragraph [ref=e1604]: has uploaded test_document1.pdf.
+                - generic [ref=e1606]:
+                  - generic [ref=e1607]: N B
+                  - generic [ref=e1609]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2983]
+                    - generic [ref=e1611]: 4:00 PM
+                    - paragraph [ref=e1618]: has restored POM.pdf.
+                - generic [ref=e1620]:
+                  - generic [ref=e1621]: N B
+                  - generic [ref=e1623]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2984]
+                    - generic [ref=e1625]: 3:59 PM
+                    - paragraph [ref=e1632]: has deleted POM.pdf.
+                - generic [ref=e1634]:
+                  - generic [ref=e1635]: N B
+                  - generic [ref=e1637]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2985]
+                    - generic [ref=e1639]: 3:59 PM
+                    - paragraph [ref=e1646]: has uploaded test_document1.pdf.
+                - generic [ref=e1648]:
+                  - generic [ref=e1649]: N B
+                  - generic [ref=e1651]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2986]
+                    - generic [ref=e1653]: 3:57 PM
+                    - paragraph [ref=e1660]: has uploaded test_document1.pdf.
+                - generic [ref=e1662]:
+                  - generic [ref=e1663]: N B
+                  - generic [ref=e1665]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2987]
+                    - generic [ref=e1667]: 3:54 PM
+                    - paragraph [ref=e1674]: has restored POM.pdf.
+                - generic [ref=e1676]:
+                  - generic [ref=e1677]: N B
+                  - generic [ref=e1679]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2988]
+                    - generic [ref=e1681]: 3:54 PM
+                    - paragraph [ref=e1688]: has deleted POM.pdf.
+                - generic [ref=e1690]:
+                  - generic [ref=e1691]: N B
+                  - generic [ref=e1693]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2989]
+                    - generic [ref=e1695]: 3:50 PM
+                    - paragraph [ref=e1702]: has uploaded test_document1.pdf.
+                - generic [ref=e1704]:
+                  - generic [ref=e1705]: N B
+                  - generic [ref=e1707]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2990]
+                    - generic [ref=e1709]: 3:49 PM
+                    - paragraph [ref=e1716]: has uploaded test_document1.pdf.
+                - generic [ref=e1718]:
+                  - generic [ref=e1719]: N B
+                  - generic [ref=e1721]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2991]
+                    - generic [ref=e1723]: 3:45 PM
+                    - paragraph [ref=e1730]: has uploaded test_document1.pdf.
+                - generic [ref=e1732]:
+                  - generic [ref=e1733]: N B
+                  - generic [ref=e1735]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2992]
+                    - generic [ref=e1737]: 3:42 PM
+                    - paragraph [ref=e1744]: has uploaded test_document1.pdf.
+                - generic [ref=e1746]:
+                  - generic [ref=e1747]: N B
+                  - generic [ref=e1749]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2993]
+                    - generic [ref=e1751]: 3:20 PM
+                    - paragraph [ref=e1758]: has uploaded POM.pdf.
+                - generic [ref=e1760]:
+                  - generic [ref=e1761]: N B
+                  - generic [ref=e1763]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2994]
+                    - generic [ref=e1765]: 3:19 PM
+                    - paragraph [ref=e1772]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e2995] [cursor=pointer]:
+                    - generic [ref=e1774]: UNDO
+                - generic [ref=e1779]:
+                  - generic [ref=e1780]: N B
+                  - generic [ref=e1782]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2996]
+                    - generic [ref=e1784]: 3:19 PM
+                    - paragraph [ref=e1791]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e2997] [cursor=pointer]:
+                    - generic [ref=e1793]: UNDO
+                - generic [ref=e1798]:
+                  - generic [ref=e1799]: N B
+                  - generic [ref=e1801]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e2998]
+                    - generic [ref=e1803]: 3:19 PM
+                    - paragraph [ref=e1810]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e2999] [cursor=pointer]:
+                    - generic [ref=e1812]: UNDO
+                - generic [ref=e1817]:
+                  - generic [ref=e1818]: N B
+                  - generic [ref=e1820]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e3000]
+                    - generic [ref=e1822]: 3:19 PM
+                    - paragraph [ref=e1829]: has deleted test_document1.pdf.
+                  - button "Undo last action" [ref=e3001] [cursor=pointer]:
+                    - generic [ref=e1831]: UNDO
+                - generic [ref=e1836]:
+                  - generic [ref=e1837]: N B
+                  - generic [ref=e1839]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e3002]
+                    - generic [ref=e1841]: 3:08 PM
+                    - paragraph [ref=e1848]: has uploaded test_document1.pdf.
+                - generic [ref=e1850]:
+                  - generic [ref=e1851]: N B
+                  - generic [ref=e1853]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e3003]
+                    - generic [ref=e1855]: 3:06 PM
+                    - paragraph [ref=e1862]: has uploaded test_document1.pdf.
+                - generic [ref=e1864]:
+                  - generic [ref=e1865]: N B
+                  - generic [ref=e1867]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e3004]
+                    - generic [ref=e1869]: 3:04 PM
+                    - paragraph [ref=e1876]: has uploaded test_document1.pdf.
+                - generic [ref=e1878]:
+                  - generic [ref=e1879]: N B
+                  - generic [ref=e1881]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e3005]
+                    - generic [ref=e1883]: 2:58 PM
+                    - paragraph [ref=e1890]: has renamed test_document1.pdf to test_document1.pdf.
+                - generic [ref=e1892]:
+                  - generic [ref=e1893]: N B
+                  - generic [ref=e1895]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e3006]
+                    - generic [ref=e1897]: 2:56 PM
+                    - paragraph [ref=e1904]: has uploaded test_document1.pdf.
+              - generic [ref=e1905]:
+                - generic [ref=e1907]:
+                  - generic [ref=e1908]: Wednesday, October 14, 2026
+                  - generic [ref=e1909]: Wednesday, October 14, 2026
+                - generic [ref=e1911]:
+                  - generic [ref=e1912]: N B
+                  - generic [ref=e1914]:
+                    - generic "NiwTaxCaddy BlankData" [ref=e3007]
+                    - generic [ref=e1916]: 3:27 PM
+                    - paragraph [ref=e1925]: has accepted TCprod-TR-03's Connection Request.
+            - link [ref=e3008] [cursor=pointer]:
+              - /url: "#/2025/full-activity-feed"
+              - button "View Full History" [ref=e3009]
+  - button "Hello, have a question? Let’s chat." [ref=e3010] [cursor=pointer]

@@ -1,0 +1,108 @@
+{
+  "cookies": [
+    {
+      "name": "__cf_bm",
+      "value": "RYcvBNKh0tPxbo87jybs67ZnnItXsVcbJyQCIT0rAEc-1792068640.7504535-1.0.1.1-JD5Y4SRerxDZGGu5x0FdO7nqASM2HVYmSzKDyT5zK4f__rameTOTx7O2y6rUpn9foTYS88RUghi9cP1suTVtcnAM_gnU8teBAIdetg03PXmj.5Wjqu5J3CwLJeHI9dBg",
+      "domain": ".taxcaddy.com",
+      "path": "/",
+      "expires": 1792070442.087638,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "U9DTtmRseaWAvTeC5uaO6gxycnZym527Ps2SU_zApQw-1792068641.8349407-1.0.1.1-YQzT.NQrH_S0pmGvn3MUZLN7_9BVFKcKIi37E9T55eh6eC33z.2zT8eGTXTMwFY24WSUc1ke0G44S5A1rYWQ91p3KgGg1dtfXBMUtnlM.rukWG_3i6VSqRcw6PnOADxn",
+      "domain": ".onesignal.com",
+      "path": "/",
+      "expires": 1792070442.333621,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_dd_s_v2",
+      "value": "aid=7cccd1ba-07b3-4310-b87e-bfa22f5cfaf2&id=8176412d-dc45-4763-b9a8-9a75dbe14c1b&created=1792068643019&expire=1792069546348&c=0",
+      "domain": "consumer.taxcaddy.com",
+      "path": "/",
+      "expires": 1823604646.348,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "m",
+      "value": "817b644a-2408-4c62-b558-e682387821b738060d",
+      "domain": "m.stripe.com",
+      "path": "/",
+      "expires": 1826628647.915199,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__stripe_mid",
+      "value": "219b8c2f-8e42-4813-8a10-adecfc07ba82e7e262",
+      "domain": ".consumer.taxcaddy.com",
+      "path": "/",
+      "expires": 1823604647,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "__stripe_sid",
+      "value": "38641da0-a9f7-4e17-8661-88b351fd1518bd95d3",
+      "domain": ".consumer.taxcaddy.com",
+      "path": "/",
+      "expires": 1792070447,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "amplitude_idundefined",
+      "value": "eyJ1c2VySWQiOiIxOTgzODYwIiwib3B0T3V0IjpmYWxzZSwic2Vzc2lvbklkIjpudWxsLCJsYXN0RXZlbnRUaW1lIjpudWxsLCJldmVudElkIjowLCJpZGVudGlmeUlkIjowLCJzZXF1ZW5jZU51bWJlciI6MH0=",
+      "domain": "consumer.taxcaddy.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_dd_s",
+      "value": "rum=2&id=8139a07f-b4c9-4e33-a65f-018507155ae5&created=1792068643800&expire=1792069546321",
+      "domain": "consumer.taxcaddy.com",
+      "path": "/",
+      "expires": 1792069549,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Strict"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://consumer.taxcaddy.com",
+      "localStorage": [
+        {
+          "name": "00D30000000pLSL_WEB_STORAGE",
+          "value": "{}"
+        },
+        {
+          "name": "SKIP_TOKEN:niwtaxcaddy+blankdata@gmail.com",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "origin": "https://thomsonreutersglis2e.my.site.com",
+      "localStorage": [
+        {
+          "name": "00D30000000pLSL_WEB_STORAGE",
+          "value": "{}"
+        }
+      ]
+    }
+  ]
+}

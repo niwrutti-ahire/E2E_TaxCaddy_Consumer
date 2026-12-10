@@ -1,0 +1,37 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4881]:
+    - generic [ref=e4883]:
+      - generic [ref=e4884]:
+        - img "Working in comfort" [ref=e4885]
+        - generic [ref=e4925]: EASY TO USE
+      - generic [ref=e4926]:
+        - img "Saved time" [ref=e4927]
+        - generic [ref=e4970]: SAVES TIME
+      - generic [ref=e4971]:
+        - img "Relaxing on the beach" [ref=e4972]
+        - generic [ref=e5004]: REDUCES TAXSEASON STRESS
+    - generic [ref=e5007]:
+      - generic [ref=e5009]:
+        - generic [ref=e5010]: WELCOME TO
+        - generic [ref=e5015]:
+          - text: Don't have an account?
+          - link "Sign Up" [ref=e5016] [cursor=pointer]:
+            - /url: "#/enrollment"
+      - alert [ref=e5017]:
+        - paragraph [ref=e5023]: You have been logged out successfully.
+      - heading "Sign In" [level=1] [ref=e5025]
+      - generic [ref=e5027]:
+        - generic [ref=e5032]:
+          - generic: Email
+          - textbox "Email" [ref=e5034]
+        - generic [ref=e5035]:
+          - generic [ref=e5039]:
+            - generic: Password
+            - textbox "Password" [ref=e5041]
+          - button "Toggle show password" [ref=e5045] [cursor=pointer]
+        - button "SIGN IN" [ref=e5049] [cursor=pointer]
+        - link "Send me a New Login Link" [ref=e5051] [cursor=pointer]:
+          - /url: "#/forgot-password"
+        - link "Having trouble logging in?" [ref=e5053] [cursor=pointer]:
+          - /url: "#/forgot-password"
+  - button "Hello, have a question? Let’s chat." [ref=e5054] [cursor=pointer]

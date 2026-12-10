@@ -1,0 +1,1 @@
+{"attachments":[],"errors":[{"message":"beforeEach hook failed: Fixture \"authedPage\" timeout of 30000ms exceeded during setup.","trace":"Fixture \"authedPage\" timeout of 30000ms exceeded during setup.\n    at D:\\niwrutti\\automation\\NIWAUTO\\E2E_TaxCaddy_Consumer\\tests\\utils\\auth.js:11:23","timestamp":1792140065063}]}

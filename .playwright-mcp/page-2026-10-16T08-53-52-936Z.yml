@@ -1,0 +1,87 @@
+- generic [ref=e1]:
+  - generic [ref=e177]:
+    - generic [ref=e178]:
+      - banner [ref=e179]:
+        - link [ref=e685] [cursor=pointer]: Skip to main content
+        - generic [ref=e181]:
+          - link [ref=e686] [cursor=pointer]:
+            - /url: "#/2026/overview"
+          - generic [ref=e187]:
+            - button [ref=e688] [cursor=pointer]
+            - button [ref=e689] [cursor=pointer]:
+              - generic [ref=e195]: N B
+              - generic [ref=e196]: NiwTaxCaddy BlankData
+              - button [ref=e690]:
+                - generic [ref=e663]: Feedback
+      - navigation [ref=e201]:
+        - generic [ref=e202]:
+          - generic [ref=e204]:
+            - tab [ref=e691] [cursor=pointer]:
+              - generic [ref=e209]: Overview
+            - tab [selected] [ref=e692] [cursor=pointer]:
+              - generic [ref=e215]: Documents
+            - tab [ref=e693] [cursor=pointer]:
+              - generic [ref=e221]: Messages
+            - tab [ref=e694] [cursor=pointer]:
+              - generic [ref=e227]: Tax Returns
+            - tab [ref=e695] [cursor=pointer]:
+              - generic [ref=e233]: Tax Payments
+            - tab [ref=e696] [cursor=pointer]:
+              - generic [ref=e238]: Invoices
+          - generic [ref=e239]:
+            - generic [ref=e240]: "Search:"
+            - combobox [ref=e697]
+          - button [ref=e698] [cursor=pointer]
+          - generic [ref=e245]: When results are available use up and down arrow keys to navigate.
+    - main [ref=e246]:
+      - generic [ref=e611]:
+        - generic [ref=e612]:
+          - generic [ref=e613]:
+            - generic [ref=e615]:
+              - generic [ref=e616]: TAX YEAR
+              - combobox [ref=e699] [cursor=pointer]
+            - button [ref=e700] [cursor=pointer]:
+              - generic [ref=e624]: Smart Links
+          - generic [ref=e625]: "Phase: Gather & Prepare"
+        - generic [ref=e629]:
+          - generic [ref=e630]:
+            - heading [level=1] [ref=e701]: View Requested Items and Manage Your Documents
+            - generic [ref=e664]:
+              - generic [ref=e665]:
+                - heading [level=2] [ref=e702]: Uploaded Documents
+                - tablist [ref=e667]:
+                  - tab [ref=e703] [cursor=pointer]: Requested Items (0)
+                  - tab [selected] [ref=e704] [cursor=pointer]: Uploaded Documents (0)
+                - alert [ref=e670]:
+                  - button [disabled]:
+                    - generic: DOWNLOAD
+              - button [ref=e705] [cursor=pointer]:
+                - generic [ref=e675]: Drag and drop or click to upload documents like W-2s, 1099s, 1098s, Schedule K-1s, etc.
+              - generic [ref=e678]:
+                - generic [ref=e681]: You don't have any uploaded documents yet.
+                - button [ref=e706] [cursor=pointer]: Upload Documents
+          - generic [ref=e653]:
+            - heading [level=2] [ref=e707]: Activity Feed
+            - generic [ref=e709]:
+              - generic [ref=e713]: You don't have any activity yet.
+              - generic [ref=e714]: Once you start collecting documents and sending messages, all your activity appears here.
+  - button [ref=e715] [cursor=pointer]
+  - dialog [ref=e718]:
+    - heading "Name Your Smart Link" [level=2] [ref=e719]
+    - button "Close" [ref=e720] [cursor=pointer]
+    - generic [ref=e724]:
+      - paragraph [ref=e725]: Create a name for your Smart Link to differentiate it from others in your account. The institution name will be added automatically, but this name should be unique and include only account identifying information (for example, “account holder’s name").
+      - paragraph [ref=e732]: Smart Link name can only contain letters, numbers, spaces, “_” or “-”.
+      - generic [ref=e733]:
+        - generic:
+          - text: SMART LINK NAME
+          - generic [aria-hidden]: "*"
+        - generic [ref=e734]:
+          - textbox "SMART LINK NAME" [ref=e735]
+          - group [aria-hidden]:
+            - generic: SMART LINK NAME *
+        - paragraph [ref=e736]:
+          - generic [ref=e737]: 30 characters remaining
+    - generic [ref=e739]:
+      - button "CANCEL" [ref=e740] [cursor=pointer]
+      - button "Continue" [ref=e741] [cursor=pointer]
